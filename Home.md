@@ -1,0 +1,13 @@
+# Welcome to the juanpqn.github.io wiki!
+
+## SAP
+* https://developers.sap.com/
+* https://developers.sap.com/topics/hana.html
+* https://help.sap.com/doc/fbb802faa34440b39a5b6e3814c6d3b5/2.0.05/en-US/SAP_HANA_Developer_Guide_for_SAP_HANA_Studio_en.pdf
+* https://community.sap.com/resources/missions-badges
+
+## REACT
+
+## AZURE
+
+## AWS
