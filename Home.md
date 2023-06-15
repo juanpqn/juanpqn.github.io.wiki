@@ -1,6 +1,8 @@
 # Welcome to the juanpqn.github.io wiki!
 
 ## SAP
+### Courses and Badges
+### References
 * https://developers.sap.com/
 * https://developers.sap.com/topics/hana.html
 * https://help.sap.com/doc/fbb802faa34440b39a5b6e3814c6d3b5/2.0.05/en-US/SAP_HANA_Developer_Guide_for_SAP_HANA_Studio_en.pdf
@@ -9,5 +11,9 @@
 ## REACT
 
 ## AZURE
+### Courses and Badges
+* https://www.udemy.com/share/1032Sy3@ewcIDztEwe6k1G9cj7BrqY965mcuwutFO6Cyu0wHByXNzLCBx5ZLBqaPKbegF7yN/
 
 ## AWS
+### Courses and Badges
+* https://www.dio.me/certificate/F881F52F
